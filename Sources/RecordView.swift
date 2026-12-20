@@ -7,19 +7,7 @@ struct RecordView: View {
         ZStack {
             Color.black.ignoresSafeArea()
 
-            if recorder.isRecording {
-                VStack {
-                    HStack {
-                        Spacer()
-                        Circle()
-                            .fill(Color(red: 0.35, green: 0, blue: 0))
-                            .frame(width: 10, height: 10)
-                            .padding(24)
-                    }
-                    Spacer()
-                }
-            }
-
+            // Fully black while recording; a faint hint only when idle.
             VStack {
                 Spacer()
                 Text(recorder.message)
