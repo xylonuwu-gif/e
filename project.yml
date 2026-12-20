@@ -1,0 +1,29 @@
+name: TapRecorder
+options:
+  bundleIdPrefix: com.taprecorder
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  TapRecorder:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Tap Recorder
+        NSCameraUsageDescription: Used to record video when you tap the screen.
+        NSMicrophoneUsageDescription: Used to record sound with your video.
+        NSPhotoLibraryAddUsageDescription: Used to save your recordings to Photos.
+        UILaunchScreen: {}
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taprecorder.app
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
